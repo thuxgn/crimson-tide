@@ -85,4 +85,68 @@ Cần có **Git**, **Unity Hub** và **Unity Editor 6000.6.3f1**. Đảm bảo U
 ## Thành viên thực hiện
 
 <!-- readme: collaborators,contributors -start -->
+<table>
+	<tbody>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/Na-Ca-Sa">
+                    <img src="https://avatars.githubusercontent.com/u/192059379?v=4" width="100;" alt="Na-Ca-Sa"/>
+                    <br />
+                    <sub><b>Na-Ca-Sa</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/thuxgn">
+                    <img src="https://avatars.githubusercontent.com/u/197101876?v=4" width="100;" alt="thuxgn"/>
+                    <br />
+                    <sub><b>Thuc</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/nguyendangs2006-wq">
+                    <img src="https://avatars.githubusercontent.com/u/366930925?v=4" width="100;" alt="nguyendangs2006-wq"/>
+                    <br />
+                    <sub><b>nguyendangs2006-wq</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/tranvupro55-create">
+                    <img src="https://avatars.githubusercontent.com/u/331637772?v=4" width="100;" alt="tranvupro55-create"/>
+                    <br />
+                    <sub><b>tranvupro55-create</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/tet21575-sys">
+                    <img src="https://avatars.githubusercontent.com/u/316846141?v=4" width="100;" alt="tet21575-sys"/>
+                    <br />
+                    <sub><b>tet21575-sys</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/va-aethetic">
+                    <img src="https://avatars.githubusercontent.com/u/189944815?v=4" width="100;" alt="va-aethetic"/>
+                    <br />
+                    <sub><b>Nguyen Viet Anh</b></sub>
+                </a>
+            </td>
+		</tr>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/donwit1711">
+                    <img src="https://avatars.githubusercontent.com/u/133959545?v=4" width="100;" alt="donwit1711"/>
+                    <br />
+                    <sub><b>Dôn Wít</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/nguyengiaphu5926-eng">
+                    <img src="https://avatars.githubusercontent.com/u/341766481?v=4" width="100;" alt="nguyengiaphu5926-eng"/>
+                    <br />
+                    <sub><b>nguyengiaphu5926-eng</b></sub>
+                </a>
+            </td>
+		</tr>
+	</tbody>
+</table>
 <!-- readme: collaborators,contributors -end -->
