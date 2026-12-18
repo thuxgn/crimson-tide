@@ -1,50 +1,88 @@
->AI tools were utilized during the development of this project.
+# Crimson Tide
 
-## Contribution Workflow
+![Unity 6000.6.3f1](https://img.shields.io/badge/Unity-6000.6.3f1-222222)
+![C#](https://img.shields.io/badge/C%23-512BD4)
+![Windows](https://img.shields.io/badge/PC-Windows-0078D4)
+![Kinh dị sinh tồn](https://img.shields.io/badge/Kinh_d%E1%BB%8B-sinh_t%E1%BB%93n-941B2D)
 
-### 1. Fork & Clone the Repository
-1. Click the **Fork** button at the top right of this repository to create your own copy on GitHub.
-2. Clone your forked repository to your local machine:
+**Crimson Tide** là game kinh dị sinh tồn với đồ họa pixel art 2D và góc nhìn từ trên xuống. Trong vai một tuần tra viên mắc kẹt trên đảo, bạn phải tìm lại ba đồng đội giữa lúc nguồn tiếp tế cạn dần và những người nhiễm bệnh vẫn lang thang trong bóng tối.
+
+[Chạy game trong Unity](#chay-game) · [Điều khiển](#phim-tat) · [Thành viên](#nhom-4)
+
+## Cốt truyện
+
+Bốn tháng trước, những vệt nước đỏ theo thủy triều tràn vào bến cảng. Ngư dân và công nhân tại bến là những người đầu tiên phát bệnh. Khi dịch lan sâu vào khu dân cư, người trên đảo bắt đầu gọi căn bệnh ấy là “Thủy Triều Đỏ”. Rồi mọi liên lạc với đất liền chìm vào im lặng.
+
+Trong chuyến tuần tra, bạn là người cuối cùng nghe thấy giọng của cả ba đồng đội trước khi tín hiệu bị cắt. Giờ đây, chiếc bộ đàm là hy vọng lớn nhất để tìm lại họ.
+
+## Tính năng nổi bật
+
+- **Khám phá trong bóng tối** — Dùng đèn pin để dò đường. Tường và vật cản che khuất ánh sáng, khiến bạn khó quan sát phía sau những góc khuất.
+- **Sinh tồn** — Theo dõi sức khỏe, mức đói và cơn khát. Dùng thức ăn, nước uống và vật tư y tế khi cần.
+- **Quản lý hành trang** — Thu thập vật phẩm, cất đồ vào rương và sắp xếp những món cần dùng nhanh trên thanh phím tắt.
+- **Chế tạo** — Tận dụng nguyên liệu tìm được để làm băng gạc, bộ sơ cứu và đạn súng lục.
+- **Chiến đấu** — Dùng rìu khi áp sát hoặc giữ khoảng cách bằng súng lục. Mỗi phát bắn đều tiêu tốn số đạn bạn mang theo.
+
+<a name="chay-game"></a>
+
+## Cài đặt và chạy game
+
+Cần có **Git**, **Unity Hub** và **Unity Editor 6000.6.3f1**. Đảm bảo Unity có thể gọi Git và máy có kết nối mạng để tải các gói phụ thuộc trong lần mở đầu tiên.
+
+1. Tải mã nguồn về máy.
+
    ```bash
-   git clone https://github.com/<your-username>/crimson-tide.git
+   git clone https://github.com/thuxgn/crimson-tide.git
    cd crimson-tide
    ```
-3. Add the original repository as the `upstream` remote so you can stay up to date:
-   ```bash
-   git remote add upstream https://github.com/thuxgn/crimson-tide.git
-   ```
 
----
+2. Trong Unity Hub, chọn **Projects → Add → Add project from disk** và mở thư mục `crimson-tide` chứa `Assets`, `Packages` và `ProjectSettings`.
+3. Mở dự án bằng Unity **6000.6.3f1**. Chờ Unity tải các gói và nhập xong tài nguyên.
+4. Trong cửa sổ **Project**, mở [MainMenu.unity](Assets/Scenes/MainMenu.unity). Nhấn nút **▶ Play** trên thanh công cụ của Unity.
+5. Trong cửa sổ **Game**, chọn **PLAY** để vào màn chơi [SampleScene36.unity](Assets/Scenes/SampleScene36.unity).
 
-### 2. Sync Fork & Pull Before Committing Any Code
-> **Important:** Always sync your fork and pull the latest changes to your local machine **before** making or committing any changes. This prevents merge conflicts on shared files.
+<a name="phim-tat"></a>
 
-1. **Sync your fork on GitHub:**
-   - Go to your forked repository page on GitHub.
-   - Click **Sync fork** > **Update branch**.
-2. **Pull the latest changes to your local machine:**
-   ```bash
-   git checkout main
-   git pull origin main
-   ```
-   *(Alternatively, you can pull directly from upstream: `git pull upstream main`)*
+## Điều khiển
 
----
+| Phím / chuột | Thao tác |
+| --- | --- |
+| `W` `A` `S` `D` | Di chuyển |
+| Giữ `Shift trái` khi di chuyển | Chạy |
+| `E` | Tương tác với đối tượng gần nhất trong tầm hoặc đóng rương đang mở |
+| `F` | Bật hoặc tắt đèn pin |
+| `I` | Mở hoặc đóng túi đồ |
+| `1` / `2` | Rút hoặc cất rìu / súng lục |
+| Các phím số | Chọn ô tương ứng trên thanh phím tắt |
+| Chuột trái | Tấn công bằng vũ khí đang cầm |
+| `R` | Nạp đạn cho súng |
+| Chuột phải | Dùng thức ăn, nước uống hoặc vật tư y tế đang chọn |
+| `Q` | Thả vật phẩm đang chọn, trừ các ô cố định |
+| `Esc` | Tạm dừng hoặc tiếp tục chơi |
 
-### 3. Make Changes & Commit
-1. Make your changes in the project.
-2. Stage and commit your code with a clear commit message:
-   ```bash
-   git add .
-   git commit -m "<description>"
-   ```
+## Công nghệ sử dụng
 
----
+| Công cụ | Vai trò |
+| --- | --- |
+| Unity 6000.6.3f1 và C# | Xây dựng màn chơi và lập trình các cơ chế trong game |
+| Universal Render Pipeline (URP) 2D | Hiển thị đồ họa và ánh sáng 2D |
+| Unity Input System | Xử lý thao tác bàn phím và chuột |
+| Aseprite và Affinity | Thiết kế đồ họa, hình ảnh pixel art và giao diện |
 
-### 4. Push & Create a Pull Request
-1. Push your branch to your forked repository:
-   ```bash
-   git push origin main
-   ```
-2. Go to your forked repository on GitHub and click **Contribute** and **Open pull request**.
-3. Add a clear title and description of what you changed, then click **Create pull request**.
+## Cấu trúc dự án
+
+| Thư mục | Nội dung |
+| --- | --- |
+| [Assets/Scenes](Assets/Scenes/) | Menu chính, màn chơi và các cảnh thử nghiệm |
+| [Assets/Scripts](Assets/Scripts/) | Mã điều khiển nhân vật, chiến đấu, ánh sáng và hệ thống túi đồ |
+| [Assets/Items](Assets/Items/) và [Assets/Recipes](Assets/Recipes/) | Dữ liệu vật phẩm và công thức chế tạo |
+| [Assets/Prefabs](Assets/Prefabs/) | Các đối tượng được cấu hình sẵn để tái sử dụng |
+| [Assets/Sprites](Assets/Sprites/) và [Assets/animation](Assets/animation/) | Hình ảnh 2D và hoạt ảnh |
+| [Assets/UI-UX](Assets/UI-UX/) | Tài nguyên giao diện người dùng |
+| [Assets/Audio](Assets/Audio/) | Tài nguyên âm thanh |
+| [Packages](Packages/) và [ProjectSettings](ProjectSettings/) | Các gói phụ thuộc và cấu hình dự án Unity |
+
+## Thành viên thực hiện
+
+<!-- readme: collaborators,contributors -start -->
+<!-- readme: collaborators,contributors -end -->
