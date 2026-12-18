@@ -7,7 +7,7 @@
 
 **Crimson Tide** là game kinh dị sinh tồn với đồ họa pixel art 2D và góc nhìn từ trên xuống. Trong vai một tuần tra viên mắc kẹt trên đảo, bạn phải tìm lại ba đồng đội giữa lúc nguồn tiếp tế cạn dần và những người nhiễm bệnh vẫn lang thang trong bóng tối.
 
-[Chạy game trong Unity](#chay-game) · [Điều khiển](#phim-tat) · [Thành viên](#nhom-4)
+[Chạy game trong Unity](#chay-game) · [Điều khiển](#phim-tat)
 
 ## Cốt truyện
 
@@ -27,19 +27,7 @@ Trong chuyến tuần tra, bạn là người cuối cùng nghe thấy giọng c
 
 ## Cài đặt và chạy game
 
-Cần có **Git**, **Unity Hub** và **Unity Editor 6000.6.3f1**. Đảm bảo Unity có thể gọi Git và máy có kết nối mạng để tải các gói phụ thuộc trong lần mở đầu tiên.
-
-1. Tải mã nguồn về máy.
-
-   ```bash
-   git clone https://github.com/thuxgn/crimson-tide.git
-   cd crimson-tide
-   ```
-
-2. Trong Unity Hub, chọn **Projects → Add → Add project from disk** và mở thư mục `crimson-tide` chứa `Assets`, `Packages` và `ProjectSettings`.
-3. Mở dự án bằng Unity **6000.6.3f1**. Chờ Unity tải các gói và nhập xong tài nguyên.
-4. Trong cửa sổ **Project**, mở [MainMenu.unity](Assets/Scenes/MainMenu.unity). Nhấn nút **▶ Play** trên thanh công cụ của Unity.
-5. Trong cửa sổ **Game**, chọn **PLAY** để vào màn chơi [SampleScene36.unity](Assets/Scenes/SampleScene36.unity).
+WIP
 
 <a name="phim-tat"></a>
 
@@ -52,7 +40,6 @@ Cần có **Git**, **Unity Hub** và **Unity Editor 6000.6.3f1**. Đảm bảo U
 | `E` | Tương tác với đối tượng gần nhất trong tầm hoặc đóng rương đang mở |
 | `F` | Bật hoặc tắt đèn pin |
 | `I` | Mở hoặc đóng túi đồ |
-| `1` / `2` | Rút hoặc cất rìu / súng lục |
 | Các phím số | Chọn ô tương ứng trên thanh phím tắt |
 | Chuột trái | Tấn công bằng vũ khí đang cầm |
 | `R` | Nạp đạn cho súng |
