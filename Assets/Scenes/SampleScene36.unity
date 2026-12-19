@@ -6742,6 +6742,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Slot
       objectReference: {fileID: 0}
+    - target: {fileID: 875454581594305749, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 875454581594305749, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 80
+      objectReference: {fileID: 0}
     - target: {fileID: 1552212087635715982, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
       propertyPath: m_text
       value: 
@@ -6845,6 +6853,14 @@ PrefabInstance:
     - target: {fileID: 7740419033478953149, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8267268127954415115, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 80
+      objectReference: {fileID: 0}
+    - target: {fileID: 8267268127954415115, guid: e591a5d59d4cdc3469e640eaa4934e34, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 85
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
